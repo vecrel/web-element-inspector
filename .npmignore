@@ -1,0 +1,40 @@
+# Source files (不发布源代码)
+src/
+scripts/
+
+# Configuration files
+.github/
+.vscode/
+.idea/
+tsconfig.json
+vite.config.ts
+
+# Git files
+.gitignore
+.git/
+
+# Documentation (可选，如果想在 NPM 上显示就不忽略)
+# README.md
+
+# Tests
+*.test.ts
+*.spec.ts
+
+# Development files
+node_modules/
+.cache/
+.parcel-cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.*
+
+# Only publish dist directory
+
